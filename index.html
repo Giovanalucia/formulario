@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <script src=""></script>
+</head>
+<body>
+    <h1>Vai na web</h1>
+    <!-- Formulário -->
+     <form>
+        <fieldset>
+            <legend >Formulario</legend>
+            <!-- Rotulo (Label) e input -->
+             <label for="nome">Nome</label>
+             <input id="nome" type="text" placeholder="Digite seu nome:" required>
+             <br>
+             <!-- O required serve para algo ser obrigatório (campo obrigatório) -->
+             <!-- Campo do tipo email -->
+             <label for="email"> Email</label>
+             <input id="email" type="email" placeholder="exemplo@email.com" required>
+             <br>
+             <!-- Campo do tipo senha -->
+              <label for="senha">Senha</label>
+              <input id="senha"type="password" required placeholder="Digite a senha">
+              <br>
+              <!-- Campo do tipo telefone -->
+               <label for="tel">Telefone</label>
+               <input id="tel" type="tel" placeholder="(19) 99999-9999" required maxlength="20">
+               <br>
+             <button type="submit">Enviar</button>
+             <button type="reset">Resetar</button>
+        </fieldset>
+     </form>
+</body>
+</html>
+
+<!-- type= serve para dar o tipo de dado que vai ser inserido. for e o id= são ligados é quando clicam no label abre a caixinha do input.Paceholder= Serve para adicionar um texto dentro da caixa do input. Required= Serve para bloquear o usuario avançar sem preencher o formulario.  -->
+ <!-- for = serve pra conectar com ID -->
